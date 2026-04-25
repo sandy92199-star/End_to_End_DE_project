@@ -1,0 +1,15 @@
+dev:
+  catalog: dev_catalog
+  schema_bronze: bronze
+  schema_silver: silver
+  schema_gold: gold
+  volume: lakehouse_volume
+  storage_account: azdestorage
+
+prod:
+  catalog: prod_catalog
+  schema_bronze: bronze
+  schema_silver: silver
+  schema_gold: gold
+  volume: lakehouse_volume
+  storage_account: proddestorage
